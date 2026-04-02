@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Progress</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="app">
+  <h2 class="heading">Progress</h2>
+  <div class="wrapper">
+    <div id="progress" class="progress"></div>
+
+  <div class="controls">
+    <label >
+      <input class="text_input" id="value" type="number" min="0" max="100" value="25">
+      <span class="text">Value</span>
+    </label>
+
+    <label class="custom" for="animate">
+      
+      <input id="animate" class="check" type="checkbox">
+      <span class="switch">Animate</span>
+    </label>
+
+    <label class="custom" for="hide">
+      
+      <input id="hide" class="check" type="checkbox">
+      <span class="switch">Hide</span>
+    </label>
+  </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

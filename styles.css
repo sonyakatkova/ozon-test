@@ -1,0 +1,144 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Roboto';
+  font-weight: 600;
+  margin: 0;
+}
+
+.app {
+  max-height: 100vh;
+  padding: 20px;
+}
+
+.heading{
+    position: absolute;
+    margin: 0;
+}
+
+
+.wrapper{
+    height: calc(100vh - 20px - 20px - 28px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+}
+
+.text_input{
+    
+    font-size: 18px;
+    width: 60px;
+    height: 36px;
+    border-radius: 18px;
+    border: 1px black solid;
+    text-align: center;
+   
+    
+}
+
+.text{
+    font-size: 18px;
+    padding-left: 6px;
+}
+
+.custom{
+    display: inline-block;
+}
+
+.check{
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+    appearance: none;
+}
+
+.switch{
+    display: inline-block;
+    position: relative;
+    font-size: 18px;
+    padding: 8px;
+    padding-left: 74px;
+}
+
+.switch::before{
+    content: "";
+    position: absolute;
+    width: 60px;
+    height: 36px;
+    left: 0;
+    top: 0;
+    background-color: #e6e6e6;
+    border-radius: 18px;
+    transition: background-color .3s;
+    
+}
+
+.switch::after{
+    content: "";
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: white;
+    left: 3px;
+    top: 3px;
+    transition: left .3s;
+}
+
+.check:checked + .switch::before{
+    background-color: #005cff;
+}
+
+.check:checked + .switch::after{
+    left: 27px;
+}
+
+/* круг */
+.progress {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  background: conic-gradient(#005cff 0deg, #e6e6e6 0deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+ 
+}
+
+.progress::after {
+  content: "";
+  width: 130px;
+  height: 130px;
+  background: white;
+  border-radius: 50%;
+}
+
+.progress.animated {
+  animation: spin 1.5s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.progress.hidden {
+  display: none;
+}
+
+.controls{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+@media (max-width: 600px) {
+  .wrapper {
+    flex-direction: column;
+  }
+}
